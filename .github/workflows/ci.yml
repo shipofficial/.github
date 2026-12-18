@@ -15,4 +15,4 @@ jobs:
       - name: Profile exists and has no placeholders
         run: |
           test -s profile/README.md
-          if grep -rInE "YOUR-ORG|your-org|YOUR_ORG" --exclude-dir=.git . ; then exit 1; fi
+          if grep -rInE "YOUR[-]ORG|your[-]org|YOUR[_]ORG" --exclude-dir=.git . ; then exit 1; fi
