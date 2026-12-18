@@ -11,7 +11,6 @@ and tested with a mock-API harness. Website: https://shipofficial.dev
 - [sevdesk-mcp](https://github.com/shipofficial/sevdesk-mcp) - hosted: `https://mcp.shipofficial.dev/sevdesk/mcp` - registry: `dev.shipofficial/sevdesk`
 - [flutterwave-mcp](https://github.com/shipofficial/flutterwave-mcp) - hosted: `https://mcp.shipofficial.dev/flutterwave/mcp` - registry: `dev.shipofficial/flutterwave`
 - [printful-mcp](https://github.com/shipofficial/printful-mcp) - hosted: `https://mcp.shipofficial.dev/printful/mcp` - registry: `dev.shipofficial/printful`
-- [postmark-mcp](https://github.com/shipofficial/postmark-mcp) - hosted: `https://mcp.shipofficial.dev/postmark/mcp` - registry: `dev.shipofficial/postmark`
 
 ## Tooling
 - [mcpgen](https://github.com/shipofficial/mcpgen): OpenAPI -> curated MCP server generator, mock-API test harness and spec-diff monitor.
